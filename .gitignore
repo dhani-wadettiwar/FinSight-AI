@@ -1,0 +1,33 @@
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment variables and secrets
+.env
+.env.*
+
+# ChromaDB local database
+chroma_db/
+
+# Local database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Private financial documents
+*.pdf
+*.csv
+
+# IDE files
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
